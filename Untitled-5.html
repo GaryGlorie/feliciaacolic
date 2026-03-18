@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Feliciacolic</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: white;
+}
+
+/* TITRE */
+.title {
+  text-align: center;
+  font-size: 2.5em;
+  padding: 20px;
+  letter-spacing: 5px;
+}
+
+/* GALERIE */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 15px;
+}
+
+/* CARD */
+.card {
+  background: black;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+/* IMAGE */
+.card img {
+  width: 100%;
+  height: auto; /* IMPORTANT */
+  object-fit: contain; /* IMPORTANT */
+  display: block;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .title {
+    font-size: 1.8em;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr; /* 1 image par ligne */
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="title">FELICIACOLIC</div>
+
+<div class="gallery">
+
+  <div class="card">
+    <img src="c:\Users\garyg\OneDrive\Bureau\boyo\felicia\photo 1.jpeg">
+  </div>
+
+  <div class="card">
+    <img src="c:\Users\garyg\OneDrive\Bureau\boyo\felicia\photo 2.jpeg">
+  </div>
+
+  <div class="card">
+    <img src="c:\Users\garyg\OneDrive\Bureau\boyo\felicia\photo 3.jpeg">
+  </div>
+
+</div>
+
+</body>
+</html>
